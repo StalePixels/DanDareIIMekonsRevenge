@@ -1,6 +1,18 @@
 # Dan Dare II - Mekons' Revenge Enhancer
 
-A mod for the ZX Spectrum Next of the Spectrum game Dan Dare II - Mekons' Revenge, by Andy Green and Martin Wheeler for Virgin Games, with 256-colour pictures, hardware sprites and smooth motion. The game plays as the original does. Its start-up is that of SPO/OGE.
+A mod for the ZX Spectrum Next of the Spectrum game Dan Dare II - Mekons' Revenge, by Andy Green and Martin Wheeler for Virgin Games, with 256-colour pictures, hardware sprites and smooth motion. The game plays as the original does. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/guns.png" width="256" height="192" alt="Dan and two jet pack troopers in the room with the wall guns"> <img src="docs/screenshots/treens.png" width="256" height="192" alt="Dan and two Treens beside a super Treen in its tank"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The menu with the Mekon's ship and Dan's face">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Dan Dare II Enhancer](https://spun.nextbestnetwork.com/catalogue/ui9b0n). On a Next with SPUN:
+
+```
+.spun get ui9b0n
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ui9b0n/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/dan_dare_ii](https://www.stalepixels.com/dev/spooge/dan_dare_ii/).
 
 ## Start it
 
