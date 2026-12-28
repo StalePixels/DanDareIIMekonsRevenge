@@ -190,9 +190,12 @@ static void score_add(uint16_t a)
             continue;
         *d -= 10;
         c = d;
-        while (*++c == '9')
+        for (;;) {
+            ++c;
+            if (++*c <= '9')
+                break;
             *c = '0';
-        ++*c;
+        }
     }
 }
 

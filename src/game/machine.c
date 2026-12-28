@@ -155,25 +155,28 @@ static void noise(uint16_t seed) __naked __z88dk_fastcall __preserves_regs(iyl,i
  * } */
     (void)seed;
 __asm
-    ld c,100
+    ld b,100
 noise_1:
-    ld d,h                          ; the next number: 5 times this one, and 1
+    ld d,h
     ld e,l
     add hl,hl
     add hl,hl
     add hl,de
+    add hl,hl
+    add hl,hl
+    add hl,hl
+    add hl,de
     inc hl
-    ld a,0x10
-    and h
-    out (0xFE),a
-    ld b,123
-noise_2:
-    djnz noise_2
-    cpl
+    ld a,h
     and 0x10
     out (0xFE),a
+    ld c,100
+noise_2:
     dec c
-    jr nz,noise_1
+    jr nz,noise_2
+    xor 0x10
+    out (0xFE),a
+    djnz noise_1
     ret
 __endasm;
 }
