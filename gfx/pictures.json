@@ -1,0 +1,850 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x6400",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 12800,
+     "length": 3072
+    },
+    {
+     "file": 1,
+     "offset": 16128,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 21504,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 26880,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 32256,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 37632,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 43008,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 48384,
+     "length": 5120
+    },
+    {
+     "file": 1,
+     "offset": 53760,
+     "length": 1024
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "game",
+   "region": "game",
+   "page": 53,
+   "pages": 13,
+   "pictures": [
+    "tiles",
+    "figures"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "tiles",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "figures",
+   "first": 0,
+   "count": 256
+  }
+ ],
+ "pictures": [
+  {
+   "id": "tiles/a0",
+   "region": "game",
+   "address": "0x9800",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "tiles/a1",
+   "region": "game",
+   "address": "0x9C00",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "tiles/b0",
+   "region": "game",
+   "address": "0xA100",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "tiles/b1",
+   "region": "game",
+   "address": "0xA500",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "tiles/c0",
+   "region": "game",
+   "address": "0xAA00",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "tiles/c1",
+   "region": "game",
+   "address": "0xAE00",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "tiles"
+   ]
+  },
+  {
+   "id": "figures/00_treen_left0",
+   "region": "game",
+   "address": "0xB300",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/01_treen_left1",
+   "region": "game",
+   "address": "0xB360",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/02_treen_left2",
+   "region": "game",
+   "address": "0xB3C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/03_treen_left3",
+   "region": "game",
+   "address": "0xB420",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/04_treen_turn0",
+   "region": "game",
+   "address": "0xB480",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/05_treen_turn1",
+   "region": "game",
+   "address": "0xB4E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/06_treen_turn2",
+   "region": "game",
+   "address": "0xB540",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/07_treen_right0",
+   "region": "game",
+   "address": "0xB5A0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/08_treen_right1",
+   "region": "game",
+   "address": "0xB600",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/09_treen_right2",
+   "region": "game",
+   "address": "0xB660",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/10_treen_right3",
+   "region": "game",
+   "address": "0xB6C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/11_treen_fire_left",
+   "region": "game",
+   "address": "0xB720",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/12_treen_fire_right",
+   "region": "game",
+   "address": "0xB780",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/13_treen_ring0",
+   "region": "game",
+   "address": "0xB7E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/14_treen_ring1",
+   "region": "game",
+   "address": "0xB840",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/15_rider_left0",
+   "region": "game",
+   "address": "0xB8A0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/16_rider_left1",
+   "region": "game",
+   "address": "0xB900",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/17_rider_left2",
+   "region": "game",
+   "address": "0xB960",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/18_rider_left3",
+   "region": "game",
+   "address": "0xB9C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/19_rider_turn0",
+   "region": "game",
+   "address": "0xBA20",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/20_rider_turn1",
+   "region": "game",
+   "address": "0xBA80",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/21_rider_turn2",
+   "region": "game",
+   "address": "0xBAE0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/22_rider_right0",
+   "region": "game",
+   "address": "0xBB40",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/23_rider_right1",
+   "region": "game",
+   "address": "0xBBA0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/24_rider_right2",
+   "region": "game",
+   "address": "0xBC00",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/25_rider_right3",
+   "region": "game",
+   "address": "0xBC60",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/26_rider_fire_left",
+   "region": "game",
+   "address": "0xBCC0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/27_rider_fire_right",
+   "region": "game",
+   "address": "0xBD20",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/28_rider_ring0",
+   "region": "game",
+   "address": "0xBD80",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/29_rider_ring1",
+   "region": "game",
+   "address": "0xBDE0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/30_rider_front",
+   "region": "game",
+   "address": "0xBE40",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/31_mekon_left0",
+   "region": "game",
+   "address": "0xBEA0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/32_mekon_left1",
+   "region": "game",
+   "address": "0xBF00",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/33_mekon_left2",
+   "region": "game",
+   "address": "0xBF60",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/34_mekon_left3",
+   "region": "game",
+   "address": "0xBFC0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/35_mekon_turn0",
+   "region": "game",
+   "address": "0xC020",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/36_mekon_turn1",
+   "region": "game",
+   "address": "0xC080",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/37_mekon_turn2",
+   "region": "game",
+   "address": "0xC0E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/38_mekon_right0",
+   "region": "game",
+   "address": "0xC140",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/39_mekon_right1",
+   "region": "game",
+   "address": "0xC1A0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/40_mekon_right2",
+   "region": "game",
+   "address": "0xC200",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/41_mekon_right3",
+   "region": "game",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/42_mekon_fire_left",
+   "region": "game",
+   "address": "0xC2C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/43_mekon_fire_right",
+   "region": "game",
+   "address": "0xC320",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/44_mekon_ring0",
+   "region": "game",
+   "address": "0xC380",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/45_mekon_ring1",
+   "region": "game",
+   "address": "0xC3E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/46_mekon_front",
+   "region": "game",
+   "address": "0xC440",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/47_trooper_left0",
+   "region": "game",
+   "address": "0xC4A0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/48_trooper_left1",
+   "region": "game",
+   "address": "0xC500",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/49_trooper_left2",
+   "region": "game",
+   "address": "0xC560",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/50_trooper_left3",
+   "region": "game",
+   "address": "0xC5C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/51_trooper_turn0",
+   "region": "game",
+   "address": "0xC620",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/52_trooper_turn1",
+   "region": "game",
+   "address": "0xC680",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/53_trooper_turn2",
+   "region": "game",
+   "address": "0xC6E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/54_trooper_right0",
+   "region": "game",
+   "address": "0xC740",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/55_trooper_right1",
+   "region": "game",
+   "address": "0xC7A0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/56_trooper_right2",
+   "region": "game",
+   "address": "0xC800",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/57_trooper_right3",
+   "region": "game",
+   "address": "0xC860",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/58_trooper_fire_left",
+   "region": "game",
+   "address": "0xC8C0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/59_trooper_fire_right",
+   "region": "game",
+   "address": "0xC920",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/60_trooper_ring0",
+   "region": "game",
+   "address": "0xC980",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  },
+  {
+   "id": "figures/61_trooper_ring1",
+   "region": "game",
+   "address": "0xC9E0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "sets": [
+    "figures"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "tables",
+   "region": "game",
+   "address": "0xF730",
+   "length": 1320
+  },
+  {
+   "id": "door",
+   "region": "game",
+   "address": "0xF4A5",
+   "length": 12
+  }
+ ]
+}
